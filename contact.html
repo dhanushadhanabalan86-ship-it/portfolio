@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="Contact Dhanusha about a design or development project.">
+  <title>Contact — Dhanusha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="wordmark" href="index.html" aria-label="Dhanusha, home"><span>D</span><i>.</i></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="projects.html">Projects</a><a class="nav-contact" href="contact.html" aria-current="page">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+      <div class="page-width contact-grid">
+        <div class="section-label"><span>04</span><span>Contact</span></div>
+        <div class="contact-main">
+          <p class="eyebrow">Have something in mind?</p>
+          <h1 id="contact-title">Let’s make<br><span>it matter.</span></h1>
+          <div class="contact-columns">
+            <div class="contact-aside">
+              <p>Tell me a little about what you’re working on. I’ll get back to you soon.</p>
+              <a class="email-link" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
+              <p class="placeholder-note">Replace this sample email address with yours.</p>
+            </div>
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Name" required minlength="2"></div>
+              <div class="form-field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+              <div class="form-field"><label for="message">A little about your project</label><textarea id="message" name="message" rows="3" placeholder="What are you thinking about?" required minlength="10"></textarea></div>
+              <button class="submit-button" type="submit">Prepare email <span aria-hidden="true">↗</span></button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="page-width footer-inner">
+      <a class="wordmark footer-mark" href="index.html" aria-label="Dhanusha, home"><span>D</span><i>.</i></a>
+      <p>Thoughtful by design. Built with care.</p>
+      <a href="#main" class="back-top">Back to top ↑</a>
+      <span class="copyright">© <span id="year">2026</span> Dhanusha</span>
+    </div>
+  </footer>
+</body>
+</html>
